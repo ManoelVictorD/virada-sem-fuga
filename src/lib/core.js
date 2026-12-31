@@ -68,7 +68,7 @@ export function fechar(r) {
 export function validarEntrada(e) {
   const erros = [];
   if (!e || typeof e !== 'object') return ['Entrada ausente.'];
-  if (!['cao', 'gato'].includes(e.especie)) erros.push('Informe se e cao ou gato.');
+  if (!['cao', 'gato'].includes(e.especie)) erros.push('Informe se e cão ou gato.');
   if (!['filhote', 'adulto', 'idoso'].includes(e.idade)) erros.push('Informe a faixa de idade.');
   if (!['nenhuma', 'cardiaco', 'epilepsia', 'outra'].includes(e.saude)) erros.push('Informe a condição de saúde conhecida.');
   if (!['foge', 'esconde', 'treme', 'calmo'].includes(e.reacao)) erros.push('Informe como o animal reagiu em festas anteriores.');
@@ -96,27 +96,27 @@ export function avaliar(e, hoje) {
   const r = resultadoBase(nivel === 'alto' ? 'grave' : nivel === 'moderado' ? 'atencao' : 'ok',
     `Risco ${nivel}, ${pontos}/100`,
     nivel === 'alto' ? 'PREPARAR A CASA HOJE, NÃO NA ÚLTIMA HORA' : 'VIRADA SEM FUGA: PLANO PRONTO',
-    `Plano para ${nome} ${e.idade}, reação conhecida de ${e.reacao}, saúde ${e.saude}, ficando em ${e.comodo}. Caes e gatos ouvem mais que a gente: medo, estresse e pânico com estampido levam a fuga e acidente. O plano abaixo começa a tarde, não a meia-noite.`);
+    `Plano para ${nome} ${e.idade}, reação conhecida de ${e.reacao}, saúde ${e.saude}, ficando em ${e.comodo}. Cães e gatos ouvem mais que a gente: medo, estresse e pânico com estampido levam a fuga e acidente. O plano abaixo começa a tarde, não a meia-noite.`);
   r.metricas = [
     { rotulo: 'Risco de fuga e acidente', valor: `${pontos}/100`, contexto: `nível ${nivel}` },
     { rotulo: 'Cômodo escolhido', valor: e.comodo, contexto: e.comodo === 'quarto' ? 'o mais protegido' : 'conferir a troca para quarto interno' },
     { rotulo: 'Identificação', valor: e.identificado ? 'Sim' : 'Não', contexto: e.identificado ? 'coleira ou chip conferidos' : 'providenciar hoje' },
-    { rotulo: 'Companhia na virada', valor: e.companhia ? 'Tutor perto' : 'Sozinho', contexto: e.companhia ? 'presenca acalma' : 'rever se der' },
+    { rotulo: 'Companhia na virada', valor: e.companhia ? 'Tutor perto' : 'Sozinho', contexto: e.companhia ? 'presença acalma' : 'rever se der' },
     { rotulo: 'Saúde', valor: e.saude, contexto: e.saude === 'nenhuma' ? 'sem condição conhecida' : 'conversar com o veterinário antes' },
   ];
   if (e.reacao === 'foge') r.sinais.push(sinal('grave', 'Já tentou fugir antes', 'Animal que já tentou escapar precisa de quarto tranquilo preparado antes da queima, janelas fechadas e frestas vedadas com toalha para abafar o som.', 'gdf'));
   else if (e.reacao === 'treme' || e.reacao === 'esconde') r.sinais.push(sinal('atencao', 'Medo conhecido', 'Tremor, respiração ofegante e esconderijo são sinais de panico. Deixe o esconderijo seguro pronto, sem acesso a varanda, escada ou espaco estreito onde possa ficar preso.', 'gdf'));
   else r.sinais.push(sinal('ok', 'Historico calmo não dispensa preparo', 'Reação calma em festa anterior reduz o risco, mas a queima do Reveillon e mais longa e mais perto. Mantenha o plano basico.', 'gdf'));
-  if (e.saude === 'cardiaco' || e.saude === 'epilepsia') r.sinais.push(sinal('grave', 'Saúde pede veterinário antes', e.saude === 'cardiaco' ? 'Em animal idoso ou cardiaco, o susto pode agravar problema do coracao.' : 'Em animal com epilepsia, o barulho pode desencadear convulsao.', 'saude'));
+  if (e.saude === 'cardiaco' || e.saude === 'epilepsia') r.sinais.push(sinal('grave', 'Saúde pede veterinário antes', e.saude === 'cardiaco' ? 'Em animal idoso ou cardíaco, o susto pode agravar problema do coracao.' : 'Em animal com epilepsia, o barulho pode desencadear convulsao.', 'saude'));
   if (e.comodo === 'varanda' || e.comodo === 'quintal') r.sinais.push(sinal('grave', 'Local exposto', 'Varanda e quintal aumentam risco de queda e fuga. Troque para quarto interno, longe da rua, com janela fechada e cortina.', 'gdf'));
-  if (!e.identificado) r.sinais.push(sinal('atencao', 'Sem identificação', 'Se escapar, identificação e o que traz de volta. O Conselho Federal de Medicina Veterinaria recomenda caes e gatos identificados, com telefone atualizado.', 'identificacao'));
+  if (!e.identificado) r.sinais.push(sinal('atencao', 'Sem identificação', 'Se escapar, identificação e o que traz de volta. O Conselho Federal de Medicina Veterinaria recomenda cães e gatos identificados, com telefone atualizado.', 'identificacao'));
   r.sinais.push(sinal('ok', 'Fogos silenciosos protegem', 'No Distrito Federal e proibido fogos com estampido acima de 100 decibéis a 100 metros da queima, pela Lei 6.647/2020. Mesmo fogos de baixo ruido pedem reduzir o barulho perto do animal.', 'lei-df'));
   r.listaConferencia = [
     'Tarde: passeio e brincadeira para gastar energia, água fresca e caixa de areia limpa.',
     '18h: preparar o quarto, fechar janelas, vedar frestas com toalha e deixar a caminha no canto mais abafado.',
-    '21h: conferir coleira com identificacao, fechar portoes e avisar quem entra e sai da casa.',
-    '23h: ficar perto, som ambiente baixo e constante, sem pegar no colo a forca se o animal quiser se esconder.',
-    'Depois da queima: procurar restos de fogos no chao antes de soltar o animal, por risco de queimadura e ingestao.',
+    '21h: conferir coleira com identificacao, fechar portões e avisar quem entra e sai da casa.',
+    '23h: ficar perto, som ambiente baixo e constante, sem pegar no colo a força se o animal quiser se esconder.',
+    'Depois da queima: procurar restos de fogos no chão antes de soltar o animal, por risco de queimadura e ingestao.',
   ];
   r.roteiro = [
     'Hoje: identificar o animal e escolher o quarto interno.',
