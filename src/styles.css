@@ -1,0 +1,87 @@
+/* Identidade própria do Virada Sem Fuga: layout noite, paleta e
+   tipografia próprias, sem paleta Armadaine e sem arquétipo do modelo. */
+@font-face{font-family:'Liberation Sans';src:url('./fonts/liberation-sans-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Liberation Sans';src:url('./fonts/liberation-sans-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@layer base, componentes, utilidades;
+@layer base{
+:root{--fundo:#1d1430;--superficie:#2a1e45;--texto:#fff4e8;--muted:#d8c9ee;--destaque:#ffcf5c;--destaque-texto:#1d1430;--borda:#4a3673;--alerta:#ff9db1;--display:Georgia, 'Times New Roman', serif;--raio:14px;--espaco:1rem}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:'Liberation Sans',Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+h1{font-family:var(--display);font-size:clamp(1.7rem,4.5vw,2.9rem);line-height:1.12;margin:.4rem 0}
+h2{font-size:1.45rem;margin:.2rem 0 .8rem}h3{font-size:1.15rem;margin:1.2rem 0 .5rem}h4{margin:1rem 0 .4rem}
+.topo{padding:2rem 1rem 1.4rem}
+.topo-grade{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:280px 1fr;gap:1.6rem;align-items:center}
+.marca{background:var(--superficie);border:1px solid var(--borda);border-radius:var(--raio);padding:1.2rem}
+.marca-nome{font-size:1.7rem;font-weight:700;margin:0;line-height:1.15}
+.marca-tipo{color:var(--muted);margin:.5rem 0 0}
+.kicker{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;margin:0}
+.sub{font-size:1.08rem;max-width:62ch}
+.nav{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
+.nav a{font-weight:700}
+.coluna{max-width:980px;margin:0 auto;padding:0 1rem 2rem;display:grid;gap:1.2rem}
+.painel{background:var(--superficie);border:1px solid var(--borda);border-radius:var(--raio);padding:1.3rem}
+.campo{display:grid;gap:.35rem;margin-bottom:1rem}
+.campo label{font-weight:700}
+.campo-check label{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}
+input,select,textarea{font:inherit;color:var(--texto);background:var(--fundo);border:1.5px solid var(--borda);border-radius:10px;padding:.65rem .8rem;width:100%}
+input[type=checkbox]{width:1.3rem;height:1.3rem;flex:none;margin-top:.15rem}
+.ajuda{color:var(--muted);margin:0;font-size:.94rem}
+.acoes-form,.acoes-resultado,.acoes-jogo{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+button,.rotulo-importar{font:inherit;font-weight:700;border-radius:999px;padding:.65rem 1.1rem;cursor:pointer;border:2px solid var(--destaque)}
+.botao-principal{background:var(--destaque);color:var(--destaque-texto)}
+.botao-secundario{background:transparent;color:var(--texto)}
+.oculto{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.veredito-cartao{border:2px solid var(--destaque);border-radius:var(--raio);padding:1.2rem;margin-top:1.4rem}
+.veredito-kicker{font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0}
+.veredito-titulo{font-family:var(--display);font-size:1.6rem;margin:.3rem 0}
+.metricas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1rem 0}
+.metrica{border:1px solid var(--borda);border-radius:12px;padding:.8rem}
+.metrica-rotulo{color:var(--muted);margin:0;font-size:.88rem;font-weight:700}
+.metrica-valor{font-size:1.35rem;font-weight:700;margin:.25rem 0;overflow-wrap:anywhere}
+.metrica-contexto{color:var(--muted);margin:0;font-size:.9rem}
+.sinais{list-style:none;padding:0;display:grid;gap:.8rem}
+.sinal{border-left:6px solid var(--borda);padding:.4rem 0 .4rem .9rem}
+.sinal-grave{border-color:#c62828}.sinal-impeditivo{border-color:#c62828}
+.sinal-atencao{border-color:var(--alerta)}.sinal-ok{border-color:#2e7d32}
+.sinal-topo{display:flex;gap:.6rem;flex-wrap:wrap;margin:0}
+.sinal-nivel{font-weight:700;text-transform:uppercase;font-size:.78rem}
+.sinal-fonte{color:var(--muted);font-size:.9rem}
+.estado-vazio,.estado-erro,.estado-carregando{border:1.5px dashed var(--borda);border-radius:12px;padding:1rem;margin-top:1rem}
+.estado-titulo{font-weight:700}
+.erro{color:#b71c1c;font-weight:700}
+.lista-salvos{list-style:none;padding:0;display:grid;gap:.6rem}
+.salvo{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;border:1px solid var(--borda);border-radius:10px;padding:.6rem}
+.salvo-rotulo{flex:1;font-weight:700}
+.fontes{display:grid;gap:.6rem;padding-left:1.2rem}
+.rodape{max-width:980px;margin:0 auto;padding:0 1rem 2.4rem;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%) translateY(200%);background:var(--texto);color:var(--fundo);padding:.7rem 1.1rem;border-radius:999px;font-weight:700;transition:transform .25s;max-width:92vw;text-align:center}
+.toast.visivel{transform:translateX(-50%) translateY(0)}
+.dashboard{margin-top:1.2rem}
+.filtros-bi{display:flex;flex-wrap:wrap;gap:1rem;margin:.8rem 0}
+.filtros-bi label{font-weight:700;display:flex;gap:.5rem;align-items:center}
+.filtros-bi select{width:auto}
+.abas-bi{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}
+.aba{border-radius:10px 10px 0 0;padding:.55rem .85rem}
+.aba.ativa{background:var(--destaque);color:var(--destaque-texto)}
+.painel-bi{border:1px solid var(--borda);border-radius:12px;padding:1rem}
+.narrativa-bi,.metodologia-bi{max-width:72ch}
+.barra-linha{display:grid;grid-template-columns:minmax(110px,190px) 1fr minmax(90px,auto);gap:.7rem;align-items:center;margin:.45rem 0}
+.barra-trilha{display:block;height:1.05rem;background:var(--fundo);border:1px solid var(--borda);border-radius:999px;overflow:hidden}
+.barra-preenchimento{display:block;height:100%;background:var(--destaque)}
+.barra-valor{font-weight:700;text-align:right}
+.barra-botao{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:.15rem .3rem;background:transparent;color:var(--texto)}
+.detalhe-bi{border:1.5px solid var(--destaque);border-radius:10px;padding:.8rem}
+.mapa-bi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.regiao-bi{border:1px solid var(--borda);border-radius:12px;padding:.9rem;display:grid;gap:.3rem}
+.regiao-bi.destaque{border:3px solid var(--destaque)}
+.tabela-bi{width:100%;border-collapse:collapse;margin:.8rem 0}
+.tabela-bi th,.tabela-bi td{border:1px solid var(--borda);padding:.5rem;text-align:left}
+.ordenar{border:0;background:transparent;color:var(--texto);padding:0;text-decoration:underline}
+.payload{background:var(--fundo);border:1px solid var(--borda);border-radius:10px;padding:.9rem}
+.recibo{border:2px dashed var(--borda);border-radius:8px;padding:1rem}
+.estado-jogo{font-weight:700}
+.topo{background-image:radial-gradient(circle at 12% 20%,#ffcf5c 0 2px,transparent 3px),radial-gradient(circle at 82% 14%,#ff9db1 0 2px,transparent 3px),radial-gradient(circle at 64% 34%,#ffffff 0 1.5px,transparent 2.5px)}.marca-nome{font-family:var(--display)}
+@media (max-width:760px){.topo-grade{grid-template-columns:1fr}.barra-linha{grid-template-columns:1fr}.barra-valor{text-align:left}}
+@media print{.nav,.acoes-form,.acoes-resultado,.toast{display:none}body{background:#fff;color:#000}}
+}

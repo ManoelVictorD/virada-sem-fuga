@@ -1,0 +1,30 @@
+{
+  "nome": "virada-sem-fuga",
+  "tipo_interface": "Web/PWA",
+  "secoes": [
+    "noite-topo",
+    "formulario",
+    "plano-horario",
+    "resultado",
+    "salvos",
+    "fontes"
+  ],
+  "header_nav": "marca-centro",
+  "cards": {
+    "geometria": "cartao-noite",
+    "raio": "20px",
+    "sombra": "brilho",
+    "colunas": 2
+  },
+  "tipografia": {
+    "display": "Georgia, 'Times New Roman', serif",
+    "corpo": "Liberation Sans",
+    "escala": "1.2"
+  },
+  "espacamento": {
+    "ritmo": "16px",
+    "container": "980px"
+  },
+  "grafico": "score-risco",
+  "rolagem": "rolagem-secoes"
+}

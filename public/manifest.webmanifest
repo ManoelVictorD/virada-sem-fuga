@@ -1,0 +1,55 @@
+{
+  "background_color": "#1d1430",
+  "description": "PWA com plano de Réveillon para cão e gato contra fuga por fogos: risco calculado, quarto seguro, identificação, horário passo a passo e texto para vizinhos, com orientação do GDF de dezembro de 2026.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "Virada Sem Fuga",
+  "orientation": "portrait",
+  "scope": "./",
+  "screenshots": [
+    {
+      "form_factor": "wide",
+      "label": "Tela principal no computador",
+      "sizes": "1440x900",
+      "src": "screenshots/resultado-desktop.png",
+      "type": "image/png"
+    },
+    {
+      "form_factor": "narrow",
+      "label": "Tela principal no celular",
+      "sizes": "390x844",
+      "src": "screenshots/resultado-mobile.png",
+      "type": "image/png"
+    }
+  ],
+  "short_name": "Virada Sem Fuga",
+  "shortcuts": [
+    {
+      "name": "Conferir agora",
+      "short_name": "Conferir",
+      "url": "./#conferir"
+    }
+  ],
+  "start_url": "./",
+  "theme_color": "#1d1430"
+}

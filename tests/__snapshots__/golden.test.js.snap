@@ -1,0 +1,19 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`golden do exemplo > titulo, veredito e contadores estaveis 1`] = `
+[
+  "Risco de fuga e acidente",
+  "Cômodo escolhido",
+  "Identificação",
+  "Companhia na virada",
+  "Saúde",
+]
+`;
+
+exports[`golden do exemplo > titulo, veredito e contadores estaveis 2`] = `
+[
+  "grave",
+  "grave",
+  "ok",
+]
+`;

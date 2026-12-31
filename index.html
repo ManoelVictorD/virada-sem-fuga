@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Virada Sem Fuga - Fogos do Réveillon sem fuga: plano para cão e gato</title>
+<meta name="description" content="PWA com plano de Réveillon para cão e gato contra fuga por fogos: risco calculado, quarto seguro, identificação, horário passo a passo e texto para vizinhos, com orientação do GDF de dezembro de 2026.">
+<meta name="theme-color" content="#1d1430">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<script src="./observabilidade-ui.js"></script>
+<link rel="preload" href="./src/fonts/liberation-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./src/fonts/liberation-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="./elevacao-a11y.css">
+<meta property="og:title" content="Virada Sem Fuga">
+<meta property="og:description" content="PWA com plano de Réveillon para cão e gato contra fuga por fogos: risco calculado, quarto seguro, identificação, horário passo a passo e texto para vizinhos, com orientação do GDF de dezembro de 2026.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Virada Sem Fuga", "url": "https://manoelvictord.github.io/virada-sem-fuga/", "description": "PWA com plano de Réveillon para cão e gato contra fuga por fogos: risco calculado, quarto seguro, identificação, horário passo a passo e texto para vizinhos, com orientação do GDF de dezembro de 2026.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body class="layout-noite">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-grade">
+    <div class="marca" role="img" aria-label="Virada Sem Fuga: Fogos do Réveillon sem fuga: plano para cão e gato">
+      <p class="marca-nome" aria-hidden="true">Virada Sem Fuga</p>
+      <p class="marca-tipo" aria-hidden="true">Web/PWA · lote de 31/12/2026</p>
+    </div>
+    <div class="topo-texto">
+      <p class="kicker">GDF e Secretaria de Proteção Animal do DF · dezembro de 2026</p>
+      <h1>Fogos do Réveillon sem fuga: plano para cão e gato</h1>
+      <p class="sub">Fogos fazem <strong>cães e gatos fugirem e se acidentarem</strong>, com risco maior para animal idoso, cardíaco ou epiléptico. O tutor só prepara a casa na última hora. Monte o plano da tarde até depois da queima, no seu aparelho.</p>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#conferir">Conferir agora</a>
+        <a href="#salvos">Salvos neste aparelho</a>
+        <a href="#fontes">Fontes e datas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="conteudo" class="coluna">
+  <section id="conferir" class="painel" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir">Conferir com os seus dados</h2>
+    <p class="ajuda">Tudo roda neste aparelho. Nada é enviado, nenhuma conta é pedida e nenhuma senha, CPF ou cartão entra aqui.</p>
+    <form id="form-conferencia" novalidate>
+        <div class="campo"><label for="campo-especie">Animal</label><select id="campo-especie" name="especie"><option value="cao">Cão</option><option value="gato">Gato</option></select></div>
+        <div class="campo"><label for="campo-idade">Faixa de idade</label><select id="campo-idade" name="idade"><option value="filhote">Filhote</option><option value="adulto">Adulto</option><option value="idoso">Idoso</option></select></div>
+        <div class="campo"><label for="campo-saude">Saúde conhecida</label><select id="campo-saude" name="saude"><option value="nenhuma">Sem condição conhecida</option><option value="cardiaco">Problema cardíaco</option><option value="epilepsia">Epilepsia</option><option value="outra">Outra condição</option></select></div>
+        <div class="campo"><label for="campo-reacao">Como reagiu em festas anteriores</label><select id="campo-reacao" name="reacao"><option value="foge">Tentou fugir</option><option value="esconde">Se esconde</option><option value="treme">Treme e fica ofegante</option><option value="calmo">Ficou calmo</option></select></div>
+        <div class="campo"><label for="campo-comodo">Onde vai ficar na virada</label><select id="campo-comodo" name="comodo"><option value="quarto">Quarto interno</option><option value="sala">Sala</option><option value="varanda">Varanda</option><option value="quintal">Quintal</option></select></div>
+        <div class="campo campo-check"><label for="campo-identificado"><input id="campo-identificado" name="identificado" type="checkbox"> Está identificado com coleira ou chip</label></div>
+        <div class="campo campo-check"><label for="campo-companhia"><input id="campo-companhia" name="companhia" type="checkbox"> Tutor fica perto na virada</label></div>
+      <div class="acoes-form">
+        <button type="submit" class="botao-principal">Conferir</button>
+        <button type="button" id="botao-exemplo" class="botao-secundario">Ver exemplo</button>
+      </div>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+  <section id="salvos" class="painel" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos">Salvos neste aparelho</h2>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+    <div id="lista-salvos"></div>
+    <div class="acoes-form">
+      <button type="button" id="exportar" class="botao-secundario">Exportar salvos em JSON</button>
+      <label class="botao-secundario rotulo-importar" for="importar">Importar salvos</label>
+      <input id="importar" type="file" accept="application/json" class="oculto">
+    </div>
+  </section>
+  <section id="fontes" class="painel" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes">Fontes, datas e limites</h2>
+    <ul class="fontes">
+        <li><strong>gdf</strong>: Agência Brasília e Secretaria de Proteção Animal do DF (28/12/2026): audição sensível faz cães e gatos sentirem medo e pânico com estampido, levando a fuga e acidente; preparar quarto tranquilo, fechar janelas e vedar frestas com toalha (fonte de 28/12/2026).</li>
+        <li><strong>saude</strong>: Serviço Veterinário Público do DF via Agência Brasília (28/12/2026): susto pode agravar problema cardíaco em animal idoso e barulho pode desencadear convulsão em animal com epilepsia (fonte de 28/12/2026).</li>
+        <li><strong>identificacao</strong>: Conselho Federal de Medicina Veterinária, citado pela Agência Brasília (28/12/2026): manter cães e gatos identificados facilita o retorno em caso de fuga (fonte de 28/12/2026).</li>
+        <li><strong>lei-df</strong>: Lei distrital 6.647/2020 e Decreto 44.189/2023, via Agência Brasília (28/12/2026): proibido fogos com estampido acima de 100 decibéis a 100 metros da queima no Distrito Federal (fonte de 28/12/2026).</li>
+    </ul>
+    <p>Dados conferidos em 31/12/2026 e válidos até 31/03/2027. Depois dessa data o teste de frescor do repositório falha de propósito até as fontes serem reconferidas. Ferramenta educativa e local, sem vínculo com órgão público, banco, loja ou plataforma citada.</p>
+  </section>
+</main>
+<footer class="rodape">
+  <p>Virada Sem Fuga · código aberto em <a href="https://github.com/ManoelVictorD/virada-sem-fuga">github.com/ManoelVictorD/virada-sem-fuga</a> · grátis, offline e sem cadastro.</p>
+</footer>
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
