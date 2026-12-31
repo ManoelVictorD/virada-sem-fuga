@@ -95,7 +95,7 @@ export function avaliar(e, hoje) {
   const nome = e.especie === 'cao' ? 'cao' : 'gato';
   const r = resultadoBase(nivel === 'alto' ? 'grave' : nivel === 'moderado' ? 'atencao' : 'ok',
     `Risco ${nivel}, ${pontos}/100`,
-    nivel === 'alto' ? 'PREPARAR A CASA HOJE, NAO NA ULTIMA HORA' : 'VIRADA SEM FUGA: PLANO PRONTO',
+    nivel === 'alto' ? 'PREPARAR A CASA HOJE, NÃO NA ULTIMA HORA' : 'VIRADA SEM FUGA: PLANO PRONTO',
     `Plano para ${nome} ${e.idade}, reação conhecida de ${e.reacao}, saúde ${e.saude}, ficando em ${e.comodo}. Caes e gatos ouvem mais que a gente: medo, estresse e pânico com estampido levam a fuga e acidente. O plano abaixo começa a tarde, não a meia-noite.`);
   r.metricas = [
     { rotulo: 'Risco de fuga e acidente', valor: `${pontos}/100`, contexto: `nível ${nivel}` },
