@@ -421,7 +421,7 @@ describe('ramos defensivos e estados alternativos', () => {
       '{"mcpServers":{"gmail":{"command":"npx","args":["-y","@gongrzhe/server-gmail-autoauth-mcp"]}}}',
       '{"mcpServers":{"godot":{"command":"npx","args":["@coding-solo/godot-mcp@0.1.1"]}}}',
       '{"args":["--host","0.0.0.0","--port","8080"]}',
-      '{"args":["--host","127.0.0.1"]}', '{"token":"segredo123456789"}',
+      '{"args":["--host","127.0.0.1"]}', '{"token":"exemplo"}',
       'TVqQAAMAAAAEAAAA', 'UlNWRwAAAAA=', 'data:image/png;base64,iVBORw0KGgo='];
     for (const campo of CAMPOS.filter((c) => c.tipo === 'texto' || c.tipo === 'area')) {
       for (const valor of textos) {
