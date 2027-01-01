@@ -23,3 +23,14 @@ Os gates do repositório cobrem lint, design, código morto, links, tipos, teste
 ## Limite honesto
 
 Este documento descreve o recorte entregue e não promete o que a ferramenta não faz. Quando uma superfície não existe neste tipo de produto, ela é declarada como não aplicável pela ausência da superfície, nunca por improbabilidade.
+
+## Ensaio de recuperação de desastre (DiRT), decisão de 2027-01-01
+
+A204, ESP-10. PWA local sem servidor próprio: 0 processos residentes,
+0 conta, registro salvo no aparelho e plano calculado na hora.
+Interromper a hospedagem na noite da virada não apaga plano já aberto
+nem registro salvo, e não há componente nosso para derrubar em
+ensaio. N/A por superfície inexistente. Gatilho nomeado: aviso
+programado por servidor, conta do tutor ou sincronização de registros
+criam serviço em produção, e o ensaio DiRT com regras de engajamento
+e parada imediata entra neste SLO antes de estrear.

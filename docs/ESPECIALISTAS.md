@@ -66,3 +66,19 @@ superficie inexistente neste PWA, nomeada na propria linha.
 - ESP-19 Release e supply chain PASSA: SBOM, atestacao verificada por script e actions fixadas por SHA.
 - ESP-20 Observabilidade e incidente PASSA: uptime abre alerta, runbook em docs/RUNBOOK.md com rollback e escalacao.
 - ESP-21 Dados, ML e IA N/A superficie: risco calculado por regra declarada com fonte, sem modelo treinado.
+
+## Passada ESP-08 a ESP-14 de 2027-01-01 (A204)
+
+Em 2027-01-01, base 720e71711147, o plano de Réveillon para cão e gato contra fuga por fogos, com risco calculado e quarto seguro passou pelas sete práticas da A204. Vereditos e evidências a seguir.
+
+| Disciplina | Veredito | Evidência |
+| --- | --- | --- |
+| ESP-08 desktop | N/A | PWA de navegador, sem janela desktop nem webview |
+| ESP-09 IoT | N/A | sem firmware nem aparelho conectado; plano calculado localmente |
+| ESP-10 cloud e SRE | N/A | 0 processos residentes, registro no aparelho, decisão em docs/SLO.md |
+| ESP-11 ofensiva | N/A | sem conta do tutor, sem senha, sem login |
+| ESP-12 defensiva e AppSec | PASSA | docs/REVISAO-DESENHO-SEGURANCA.md, PW.2 sobre listas fechadas e alerta contra sedativo |
+| ESP-13 privacidade e LGPD | N/A | registro só no aparelho, fronteira em PRIVACY.md |
+| ESP-14 QA | PASSA | teste de ramificações de pontuar sinal a sinal até o teto |
+
+Decisão exercitada no ESP-14: pontuar em src/lib/core.js, que soma reação, idade, saúde, cômodo, identificação e companhia até o teto de 100. Cobertura de ramificações mede alcance do teste, nunca prova de correção nem de requisito presente; ramificação não exercitada desta decisão: nenhuma conhecida após a passada.
