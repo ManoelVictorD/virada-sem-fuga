@@ -39,3 +39,30 @@ Os gates do repositório cobrem lint, design, código morto, links, tipos, teste
 ## Limite honesto
 
 Este documento descreve o recorte entregue e não promete o que a ferramenta não faz. Quando uma superfície não existe neste tipo de produto, ela é declarada como não aplicável pela ausência da superfície, nunca por improbabilidade.
+
+## Vereditos por disciplina em 31/12/2026
+
+Referencia, decisao e evidencia por departamento; N/A somente por
+superficie inexistente neste PWA, nomeada na propria linha.
+
+- ESP-01 Produto PASSA: dor da fuga por fogos com fonte GDF de dezembro de 2026 e plano acionavel na noite da virada.
+- ESP-02 Arquitetura PASSA: nucleo em src/lib/core.js e dados em src/lib/dados.js, interface em src/ui.js e persistencia isolada em src/lib/store.js.
+- ESP-03 UX, UI e design system PASSA: identidade noite propria, tokens em src/styles.css e design-lint no CI.
+- ESP-04 Front-end PASSA: PWA sem framework, console silencioso e estados conferidos no gate visual.
+- ESP-05 Back-end e API N/A superficie: nao ha servidor nem API, tudo roda no aparelho do tutor.
+- ESP-06 Dados e BI PASSA: painel de risco com filtros, abas e tabela ordenavel sobre os sinais do plano, fontes com data em dados.js.
+- ESP-07 Mobile PASSA: PWA instalavel e responsivo, plano disponivel offline no celular na noite dos fogos.
+- ESP-08 Desktop N/A superficie: nao ha aplicativo desktop nem Electron.
+- ESP-09 IoT e embarcado N/A superficie: nao ha firmware nem aparelho conectado.
+- ESP-10 Cloud, DevOps e SRE PASSA: Pages, uptime da pagina, release com atestacao e rollback por reversao de commit.
+- ESP-11 Seguranca ofensiva PASSA: fuzz de entrada e importacao em scripts/fuzz.mjs e ZAP na pagina publicada.
+- ESP-12 Defensiva e AppSec PASSA: CodeQL, Semgrep, segredos, dependencias auditadas e canario A49 em https nunca acessado.
+- ESP-13 Privacidade, LGPD e governanca de IA PASSA: registro so no aparelho, exportacao por escolha do tutor, sem telemetria; sem IA no produto.
+- ESP-14 QA todas as camadas PASSA: matriz A65 em docs/MATRIZ-TESTES.md, golden do plano e mutacao Stryker com piso.
+- ESP-15 Performance PASSA: orcamento em scripts/performance-budget.mjs e fontes locais em woff2.
+- ESP-16 Acessibilidade PASSA: axe, teclado, foco visivel, reduced-motion e forced-colors na folha principal.
+- ESP-17 Codigo limpo PASSA: lint real, knip para codigo morto e modulos pequenos por responsabilidade.
+- ESP-18 Documentacao e DX PASSA: README com uso e verificacao, llms.txt e docs por tema.
+- ESP-19 Release e supply chain PASSA: SBOM, atestacao verificada por script e actions fixadas por SHA.
+- ESP-20 Observabilidade e incidente PASSA: uptime abre alerta, runbook em docs/RUNBOOK.md com rollback e escalacao.
+- ESP-21 Dados, ML e IA N/A superficie: risco calculado por regra declarada com fonte, sem modelo treinado.

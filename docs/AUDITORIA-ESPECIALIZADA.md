@@ -23,3 +23,13 @@ Os gates do repositório cobrem lint, design, código morto, links, tipos, teste
 ## Limite honesto
 
 Este documento descreve o recorte entregue e não promete o que a ferramenta não faz. Quando uma superfície não existe neste tipo de produto, ela é declarada como não aplicável pela ausência da superfície, nunca por improbabilidade.
+
+## Vereditos de 31/12/2026
+
+- AUD-01 PASSA design e personalidade: noite roxa, rosa e dourado com ceu de fogos em src/styles.css, identidade propria de Reveillon conferida contra vizinhos, sem gemeo de painel generico e semelhanca abaixo de 0,70.
+- AUD-02 PASSA layout visual: screenshot desktop, tablet e mobile olhado na rubrica do gate visual, sem overflow da barra de risco, sem sobreposicao do toast e sem corte do plano nos 3 viewports.
+- AUD-03 PASSA UX e navegacao: percurso exercitado de responder especie, idade, saude e reacao ate o roteiro da noite, foco visivel, teclado conferido por scripts/teclado-check.mjs e estados vazio e de erro nomeados.
+- AUD-04 PASSA acessibilidade e performance: axe sem critical ou serious em scripts/axe-check.mjs, contraste AA da paleta noite, budget em scripts/performance-budget.mjs e bloco forced-colors na folha principal.
+- AUD-05 PASSA front-end codigo e console: console silencioso no gate, innerHTML proibido por scripts/sem-innerhtml.mjs, estado local validado em src/lib/store.js e lint real em scripts/lint-real.mjs.
+- AUD-08 PASSA arsenal aplicado: referencia Workbox sustentou o offline, referencia de componente acessivel sustentou rotulo e foco, referencia de identidade sustentou a noite propria, cadeia em docs/ARSENAL-APLICADO.md.
+- AUD-09 PASSA cetico independente: segunda verificacao tentou refutar os PASSA e achou o canario em http, a faixa de controle literal em validators.js e o runbook sem rollback; os tres corrigidos nesta passada com teste.

@@ -85,3 +85,17 @@ button,.rotulo-importar{font:inherit;font-weight:700;border-radius:999px;padding
 @media (max-width:760px){.topo-grade{grid-template-columns:1fr}.barra-linha{grid-template-columns:1fr}.barra-valor{text-align:left}}
 @media print{.nav,.acoes-form,.acoes-resultado,.toast{display:none}body{background:#fff;color:#000}}
 }
+
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  .topo { background-image: none; }
+  .painel-bi, .regiao-bi, .detalhe-bi, .payload, .recibo, .tabela-bi th, .tabela-bi td { border-color: CanvasText; }
+  .regiao-bi.destaque { border-color: Highlight; }
+  .barra-trilha { background: Canvas; border-color: CanvasText; }
+  .barra-preenchimento { background: Highlight; forced-color-adjust: none; }
+  .aba.ativa { background: Highlight; color: HighlightText; }
+  button, select, input { background: ButtonFace; color: ButtonText; border-color: ButtonText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  a { color: LinkText; }
+  .toast { background: CanvasText; color: Canvas; }
+}

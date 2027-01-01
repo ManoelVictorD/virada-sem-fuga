@@ -33,4 +33,25 @@ Aplicação estática e local publicada no GitHub Pages, com código aberto em h
 
 Hospedagem estática não permite cabeçalhos HTTP próprios; a CSP vai via meta e a proteção contra enquadramento é o frame-buster, registrado aqui com honestidade. O que a fonte não pública é declarado como não publicado ou como premissa de modelo.
 
-<!-- Tripwire de detecção A49: não acesse esta URL. http://canarytokens.com/static/images/traffic/znfi773u05q407bffys98x6wq/post.jsp -->
+<!-- Tripwire de detecção A49: não acesse esta URL. https://canarytokens.com/static/images/traffic/znfi773u05q407bffys98x6wq/post.jsp -->
+
+## Catalogo de ameacas A57 a A64 neste PWA
+
+| Item | Leitura para o Virada Sem Fuga | Controle e evidencia |
+|---|---|---|
+| A57 catalogo autoritativo | Entrada importada hostil, registro local adulterado, fonte vencida e copia nao autorizada | Matriz acima e validacao em src/lib/validators.js e src/lib/store.js |
+| A58 ASVS por risco | Sem conta e sem servidor: risco concentrado em entrada e armazenamento local | normalizarEntrada recusa lixo, textoSeguro corta controle e tamanho |
+| A59 LLM, agente e MCP | Sem IA nem agente no produto: superficie inexistente | Nenhuma chamada de modelo; llms.txt so descreve a pagina |
+| A60 KEV e inventario | Dependencias npm inventariadas contra vulnerabilidade conhecida | npm audit, Socket e SBOM nos workflows |
+| A61 SLSA e proveniencia | Release com atestacao e SBOM, actions fixadas por SHA | scripts/verificar-atestacao.sh e actions.lock |
+| A62 cloud, K8s, IoT, mobile, desktop | PWA no navegador, sem cluster, sem app de loja e sem embarcado | Service worker do shell e registros locais em src/lib/store.js |
+| A63 humano, social e insider | Ninguem pede senha, CPF ou cartao em nome do plano do pet | Canario A49 em https plantado e nunca acessado, trava canary-trava |
+| A64 deteccao e resposta exercitada | Uptime da pagina, frescor das fontes e gate visual a cada push | workflows uptime e ci, scripts/check-frescor.mjs |
+
+## Matriz de testes A65
+
+A matriz de testes por camadas esta em docs/MATRIZ-TESTES.md:
+unidade do risco, golden do plano, fuzz de entrada e importacao,
+axe e regressao visual em 3 tamanhos, console silencioso, teclado,
+mutacao Stryker, cobertura, performance, frescor e gates de
+seguranca, cada camada com comando real ou N/A por superficie.
